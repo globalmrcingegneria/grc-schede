@@ -1,10 +1,10 @@
 # Schede tecniche MRC Ingegneria
 
-Pacchetto generato il 2026-11-20 dal Gestore Schede MRC v2.
+Pacchetto generato il 2026-12-28 dal Gestore Schede MRC v2.
 
 ## Contenuto
 - `index.html` — indice navigabile delle schede
-- `schede/{id}/index.html` — pagina di destinazione di ciascuna scheda (9 totali)
+- `schede/{id}/index.html` — pagina di destinazione di ciascuna scheda (10 totali)
 - `registro.json` — snapshot dei dati sorgente (per backup e re-import)
 
 ## Pubblicazione su GitHub Pages
