@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-28T13:52:42.772Z",
+  "exportedAt": "2026-12-28T13:58:33.062Z",
   "version": 2,
-  "count": 11,
+  "count": 12,
   "schede": [
     {
       "progettoAsana": "788AB",
@@ -200,6 +200,24 @@
       "id": "S35-1-214_1200YC",
       "createdAt": "2026-12-28T13:52:10.648Z",
       "updatedAt": "2026-12-28T13:52:10.648Z"
+    },
+    {
+      "progettoAsana": "1200YC",
+      "codiceAsana": "1200YC",
+      "codiceCliente": "",
+      "fabbricato": "S16",
+      "piano": "-1",
+      "locale": "027",
+      "tipologiaIt": "Cappa",
+      "tipologiaEn": "Hood",
+      "carico": "450",
+      "ancorante": "Hilti HUS4-H M12",
+      "meseAnno": "12-2026",
+      "pdfLink": "",
+      "baseUrl": "https://globalmrcingegneria.github.io/grc-schede",
+      "id": "S16-1-027_1200YC",
+      "createdAt": "2026-12-28T13:58:14.821Z",
+      "updatedAt": "2026-12-28T13:58:14.821Z"
     }
   ]
 }
