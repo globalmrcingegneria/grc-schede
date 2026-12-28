@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-28T13:58:33.062Z",
+  "exportedAt": "2026-12-28T14:04:51.178Z",
   "version": 2,
-  "count": 12,
+  "count": 13,
   "schede": [
     {
       "progettoAsana": "788AB",
@@ -218,6 +218,24 @@
       "id": "S16-1-027_1200YC",
       "createdAt": "2026-12-28T13:58:14.821Z",
       "updatedAt": "2026-12-28T13:58:14.821Z"
+    },
+    {
+      "progettoAsana": "1200YC",
+      "codiceAsana": "1200YC",
+      "codiceCliente": "",
+      "fabbricato": "S16",
+      "piano": "-1",
+      "locale": "025",
+      "tipologiaIt": "Scaffale",
+      "tipologiaEn": "Shelf",
+      "carico": "300",
+      "ancorante": "Hilti HUS4-H M12",
+      "meseAnno": "12-2026",
+      "pdfLink": "",
+      "baseUrl": "https://globalmrcingegneria.github.io/grc-schede",
+      "id": "S16-1-025_1200YC",
+      "createdAt": "2026-12-28T14:04:32.325Z",
+      "updatedAt": "2026-12-28T14:04:32.325Z"
     }
   ]
 }
