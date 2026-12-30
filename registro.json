@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-30T08:13:28.320Z",
+  "exportedAt": "2026-12-30T08:24:01.541Z",
   "version": 2,
-  "count": 15,
+  "count": 16,
   "schede": [
     {
       "progettoAsana": "788AB",
@@ -272,6 +272,24 @@
       "id": "S35-1-028_1200YM",
       "createdAt": "2026-12-30T08:13:12.744Z",
       "updatedAt": "2026-12-30T08:13:12.744Z"
+    },
+    {
+      "progettoAsana": "1200YM",
+      "codiceAsana": "1200YM",
+      "codiceCliente": "",
+      "fabbricato": "S30",
+      "piano": "-1",
+      "locale": "123",
+      "tipologiaIt": "Armadio",
+      "tipologiaEn": "Cabinet",
+      "carico": "500",
+      "ancorante": "Hilti HUS4-H M12",
+      "meseAnno": "12-2026",
+      "pdfLink": "",
+      "baseUrl": "https://globalmrcingegneria.github.io/grc-schede",
+      "id": "S30-1-123_1200YM",
+      "createdAt": "2026-12-30T08:23:36.364Z",
+      "updatedAt": "2026-12-30T08:23:36.364Z"
     }
   ]
 }
