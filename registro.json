@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-30T08:02:27.591Z",
+  "exportedAt": "2026-12-30T08:09:00.455Z",
   "version": 2,
   "count": 14,
   "schede": [
@@ -247,13 +247,13 @@
       "tipologiaIt": "Frigo",
       "tipologiaEn": "Refrigerator",
       "carico": "250",
-      "ancorante": "Hilti HUS4-H",
+      "ancorante": "Hilti HUS4-H M12",
       "meseAnno": "12-2026",
       "pdfLink": "",
       "baseUrl": "https://globalmrcingegneria.github.io/grc-schede",
       "id": "S16-1-228_1200YM",
       "createdAt": "2026-12-30T08:02:12.269Z",
-      "updatedAt": "2026-12-30T08:02:12.269Z"
+      "updatedAt": "2026-12-30T08:08:31.390Z"
     }
   ]
 }
