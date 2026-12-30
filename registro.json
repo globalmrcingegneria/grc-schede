@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-28T14:04:51.178Z",
+  "exportedAt": "2026-12-30T08:02:27.591Z",
   "version": 2,
-  "count": 13,
+  "count": 14,
   "schede": [
     {
       "progettoAsana": "788AB",
@@ -236,6 +236,24 @@
       "id": "S16-1-025_1200YC",
       "createdAt": "2026-12-28T14:04:32.325Z",
       "updatedAt": "2026-12-28T14:04:32.325Z"
+    },
+    {
+      "progettoAsana": "1200YM",
+      "codiceAsana": "1200YM",
+      "codiceCliente": "",
+      "fabbricato": "S16",
+      "piano": "1",
+      "locale": "228",
+      "tipologiaIt": "Frigo",
+      "tipologiaEn": "Refrigerator",
+      "carico": "250",
+      "ancorante": "Hilti HUS4-H",
+      "meseAnno": "12-2026",
+      "pdfLink": "",
+      "baseUrl": "https://globalmrcingegneria.github.io/grc-schede",
+      "id": "S16-1-228_1200YM",
+      "createdAt": "2026-12-30T08:02:12.269Z",
+      "updatedAt": "2026-12-30T08:02:12.269Z"
     }
   ]
 }
